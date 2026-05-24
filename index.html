@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yamakoshi — Portfolio</title>
+  <meta name="description"
+    content="Yamakoshi — A cyberpunk-themed creative portfolio showcasing back-end development, server-side architecture, and full-stack digital solutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="shortcut icon" href="images/logo.png" type="image/x-icon" />
+</head>
+
+<body>
+
+  <!-- PARTICLE CANVAS -->
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="site-wrap">
+
+    <!-- ═══════════════════════════════════════════
+       HEADER
+  ════════════════════════════════════════════ -->
+    <header class="site-header" id="site-header">
+      <div class="container">
+        <nav class="nav-inner">
+
+          <!-- Logo -->
+          <a href="index.html" class="nav-logo">
+            <div class="logo-icon"><img src="images/logo.png" alt="Logo"
+                onerror="this.style.display='none';this.parentElement.textContent='YK'"></div>
+            <span class="logo-text">YAMAKOSHI</span>
+          </a>
+
+          <!-- Nav Links -->
+          <ul class="nav-links" id="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+
+          <!-- Social Icons -->
+          <div class="nav-socials">
+            <a href="https://www.facebook.com/share/1GG4w6yPEM/" title="Facebook" id="social-fb"><i
+                class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/tatsuya.tanz/" title="Instagram" id="social-ig"><i
+                class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/tatsuya-yamakoshi-22a39436a" title="LinkedIn" id="social-li"><i
+                class="fab fa-linkedin-in"></i></a>
+
+          </div>
+
+          <!-- Hamburger -->
+          <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+            <span></span><span></span><span></span>
+          </button>
+
+        </nav>
+      </div>
+    </header>
+
+    <!-- ═══════════════════════════════════════════
+       HERO
+  ════════════════════════════════════════════ -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-glow"></div>
+      <div class="container">
+        <div class="hero-grid">
+
+          <!-- Left: Intro -->
+          <div class="hero-left fade-in">
+            <div class="hero-badge">
+              <span class="dot"></span>
+              Available for Work
+            </div>
+            <p class="hero-greeting">Hey there, my name is</p>
+            <h1 class="hero-name">YAMAKOSHI, TATSUYA T.</h1>
+            <p class="hero-title">CREATIVE MEDIA SPECIALIST &amp; BACK-END DEVELOPER</p>
+            <p class="hero-desc">
+              I architect robust server-side systems — from scalable APIs and database
+              optimization to seamless third-party integrations. Building the engine that powers
+              the modern web.
+            </p>
+            <div class="hero-actions">
+              <a href="projects.html" class="btn btn-primary" id="hero-view-work">
+                <i class="fas fa-rocket"></i> View My Work
+              </a>
+              <a href="contact.html" class="btn btn-outline" id="hero-contact">
+                <i class="fas fa-paper-plane"></i> Let's Talk
+              </a>
+            </div>
+          </div>
+
+          <!-- Center: Portrait -->
+          <div class="hero-center">
+            <div class="portrait-wrapper">
+              <div class="portrait-frame">
+                <div class="portrait-inner">
+                  <img src="images/profile.jpg" alt="Yamakoshi"
+                    onerror="this.outerHTML='<span class=&quot;portrait-placeholder&quot;>🧑‍💻</span>'">
+                </div>
+              </div>
+              <div class="portrait-chip chip-1">✦ Design Systems</div>
+              <div class="portrait-chip chip-2">⚡ Motion Graphics</div>
+              <div class="portrait-chip chip-3">🌐 Back-end Systems</div>
+            </div>
+          </div>
+
+          <!-- Right: Stats -->
+          <div class="hero-right fade-in delay-2">
+            <div class="stat-card">
+              <div class="stat-number" data-target="7" data-suffix="+">0+</div>
+              <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="200" data-suffix="+">0+</div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="89" data-suffix="">0</div>
+              <div class="stat-label">Happy Clients</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator fade-in delay-3">
+        <a href="#skills" class="scroll-btn" aria-label="Scroll Down">
+          <i class="fas fa-arrow-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       SKILLS
+  ════════════════════════════════════════════ -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-header fade-in">
+
+          <h2 class="section-title">My <span>Skills</span></h2>
+          <div class="neon-line"></div>
+        </div>
+
+        <div class="skills-row">
+
+          <div class="skill-tile fade-in delay-1">
+            <div class="skill-tile-icon icon-javascript">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                alt="JavaScript" class="skill-logo-img">
+            </div>
+            <p class="skill-tile-name">JavaScript</p>
+            <p class="skill-tile-pct" data-target="85" data-suffix="%">0%</p>
+          </div>
+
+          <div class="skill-tile fade-in delay-2">
+            <div class="skill-tile-icon icon-php">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP"
+                class="skill-logo-img">
+            </div>
+            <p class="skill-tile-name">PHP</p>
+            <p class="skill-tile-pct" data-target="80" data-suffix="%">0%</p>
+          </div>
+
+          <div class="skill-tile fade-in delay-3">
+            <div class="skill-tile-icon icon-photoshop">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg"
+                alt="Photoshop" class="skill-logo-img">
+            </div>
+            <p class="skill-tile-name">Photoshop</p>
+            <p class="skill-tile-pct" data-target="80" data-suffix="%">0%</p>
+          </div>
+
+          <div class="skill-tile fade-in delay-4">
+            <div class="skill-tile-icon icon-capcut">
+              <img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/cap-cut.svg" alt="CapCut"
+                class="skill-logo-img">
+            </div>
+            <p class="skill-tile-name">CapCut</p>
+            <p class="skill-tile-pct" data-target="80" data-suffix="%">0%</p>
+          </div>
+
+          <div class="skill-tile fade-in delay-5">
+            <div class="skill-tile-icon icon-canva">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" alt="Canva"
+                class="skill-logo-img">
+            </div>
+            <p class="skill-tile-name">Canva</p>
+            <p class="skill-tile-pct" data-target="90" data-suffix="%">0%</p>
+          </div>
+
+          <div class="skill-tile fade-in delay-6">
+            <div class="skill-tile-icon icon-mysql">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"
+                class="skill-logo-img">
+            </div>
+            <p class="skill-tile-name">MySQL</p>
+            <p class="skill-tile-pct" data-target="75" data-suffix="%">0%</p>
+          </div>
+
+          <div class="skill-tile fade-in delay-7">
+            <div class="skill-tile-icon icon-cisco">
+              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/cisco.svg" alt="Cisco Packet Tracer"
+                class="skill-logo-img" style="filter: brightness(0) invert(1);">
+            </div>
+            <p class="skill-tile-name">Cisco Packet Tracer</p>
+            <p class="skill-tile-pct" data-target="70" data-suffix="%">0%</p>
+          </div>
+
+          <div class="skill-tile fade-in delay-8">
+            <div class="skill-tile-icon icon-figma">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma"
+                class="skill-logo-img">
+            </div>
+            <p class="skill-tile-name">Figma</p>
+            <p class="skill-tile-pct" data-target="85" data-suffix="%">0%</p>
+          </div>
+
+          <div class="skill-tile fade-in delay-9">
+            <div class="skill-tile-icon icon-excel">
+              <img src="https://img.icons8.com/color/144/microsoft-excel-2019.png" alt="Excel" class="skill-logo-img">
+            </div>
+            <p class="skill-tile-name">Excel</p>
+            <p class="skill-tile-pct" data-target="80" data-suffix="%">0%</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       PROJECTS PREVIEW
+  ════════════════════════════════════════════ -->
+    <section class="projects-section" id="projects-preview">
+      <div class="container">
+        <div class="projects-header">
+          <div class="fade-in-left">
+
+            <h2 class="section-title">My Latest <span>Projects</span></h2>
+            <div class="neon-line"></div>
+          </div>
+          <a href="projects.html" class="btn btn-outline fade-in-right">
+            View All <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+
+          <div class="glass-card project-card fade-in delay-1">
+            <span class="project-tag tag-purple">Social Media Post</span>
+            <div class="project-image">
+              <span>🎨</span>
+            </div>
+            <h3 class="project-title">Brand Identity Kit</h3>
+            <p class="project-desc">Full brand identity package including logo system, color palette, typography, and
+              usage guidelines for a lifestyle brand.</p>
+            <div class="project-tools">
+              <span class="project-tool">Canva</span>
+              <span class="project-tool">Photoshop</span>
+              <span class="project-tool">Figma</span>
+            </div>
+          </div>
+
+          <div class="glass-card project-card fade-in delay-2">
+            <span class="project-tag tag-cyan">Web Design</span>
+            <div class="project-image" style="height:220px">
+              <span>🌐</span>
+            </div>
+            <h3 class="project-title">E-Commerce Portfolio Site</h3>
+            <p class="project-desc">A fully responsive WordPress site with WooCommerce integration and custom theme
+              design for an online fashion boutique.</p>
+            <div class="project-tools">
+              <span class="project-tool">PHP</span>
+              <span class="project-tool">MySQL</span>
+              <span class="project-tool">CSS</span>
+            </div>
+          </div>
+
+          <div class="glass-card project-card fade-in delay-3">
+            <span class="project-tag tag-pink">Video Editing</span>
+            <div class="project-image" style="height:160px">
+              <span>🎬</span>
+            </div>
+            <h3 class="project-title">Cinematic Promo Reel</h3>
+            <p class="project-desc">30-second promotional video with motion graphics, color grading, and subtitle
+              animation for a tech startup launch.</p>
+            <div class="project-tools">
+              <span class="project-tool">CapCut</span>
+              <span class="project-tool">Photoshop</span>
+            </div>
+          </div>
+
+          <div class="glass-card project-card fade-in delay-4">
+            <span class="project-tag tag-green">Graphic Design</span>
+            <div class="project-image" style="height:200px">
+              <span>✨</span>
+            </div>
+            <h3 class="project-title">Event Poster Series</h3>
+            <p class="project-desc">A series of 5 event posters for a fitness brand's monthly events. Bold typography
+              meets vibrant photography.</p>
+            <div class="project-tools">
+              <span class="project-tool">Canva Pro</span>
+              <span class="project-tool">Photoshop</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       TIMELINE (Education + Experience)
+  ════════════════════════════════════════════ -->
+    <section class="timeline-section" id="timeline">
+      <div class="container">
+        <div class="fade-in" style="margin-bottom:3rem">
+
+          <h2 class="section-title">Education &amp; <span>Experience</span></h2>
+          <div class="neon-line"></div>
+        </div>
+
+        <div class="timeline-grid">
+
+          <!-- Education -->
+          <div class="fade-in-left">
+            <div class="timeline-col-title">
+              <div class="col-icon">🎓</div>
+              Education
+            </div>
+            <div class="timeline">
+
+              <div class="timeline-item">
+                <div class="timeline-dot">▲</div>
+                <div class="timeline-content">
+                  <p class="timeline-year">2023 — 2027</p>
+                  <p class="timeline-role">Bachelor of Science in Information Technology</p>
+                  <p class="timeline-place">Northeastern Mindanao Colleges</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot">▲</div>
+                <div class="timeline-content">
+                  <p class="timeline-year">2021 — 2023</p>
+                  <p class="timeline-role">Senior High School — ABM Track</p>
+                  <p class="timeline-place">Siargao Island Institute of Technology</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot">▲</div>
+                <div class="timeline-content">
+                  <p class="timeline-year">2017 — 2021</p>
+                  <p class="timeline-role">Junior High School</p>
+                  <p class="timeline-place">General Luna National High School</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Experience -->
+          <div class="fade-in-right">
+            <div class="timeline-col-title">
+              <div class="col-icon">💼</div>
+              Experience
+            </div>
+            <div class="timeline">
+
+              <div class="timeline-item">
+                <div class="timeline-dot">◆</div>
+                <div class="timeline-content">
+                  <p class="timeline-year">2023 — Present</p>
+                  <p class="timeline-role">Back-end Developer</p>
+                  <p class="timeline-place">TatsuTech Solutions</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot">◆</div>
+                <div class="timeline-content">
+                  <p class="timeline-year">2021 — 2023</p>
+                  <p class="timeline-role">Freelance Graphic Designer</p>
+                  <p class="timeline-place">Remote</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot">◆</div>
+                <div class="timeline-content">
+                  <p class="timeline-year">2020 — 2021</p>
+                  <p class="timeline-role">Video Editor</p>
+                  <p class="timeline-place">Remote</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       SERVICES
+  ════════════════════════════════════════════ -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="fade-in" style="text-align:center; margin-bottom:3rem">
+
+          <h2 class="section-title">My <span>Services</span></h2>
+          <div class="neon-line" style="margin-left:auto;margin-right:auto"></div>
+        </div>
+
+        <div class="services-grid">
+
+          <div class="glass-card service-card fade-in delay-1">
+            <div class="service-icon si-1">🎨</div>
+            <h3 class="service-title">Graphic Design</h3>
+            <p class="service-desc">Striking visuals that communicate your brand's story with precision and creativity.
+            </p>
+            <ul class="service-items">
+              <li>Logo &amp; Brand Identity</li>
+              <li>Social Media Graphics</li>
+              <li>Poster &amp; Flyer Design</li>
+              <li>Print &amp; Digital Assets</li>
+            </ul>
+          </div>
+
+          <div class="glass-card service-card fade-in delay-2">
+            <div class="service-icon si-2">🎬</div>
+            <h3 class="service-title">Video Editing</h3>
+            <p class="service-desc">Compelling video content that captures attention and drives engagement across
+              platforms.</p>
+            <ul class="service-items">
+              <li>Short-Form Content (Reels/TikTok)</li>
+              <li>Long-Form Video Production</li>
+              <li>Motion Graphics &amp; Animation</li>
+              <li>Color Grading &amp; Sound Design</li>
+            </ul>
+          </div>
+
+          <div class="glass-card service-card fade-in delay-3">
+            <div class="service-icon si-3">🌐</div>
+            <h3 class="service-title">Back-end Development</h3>
+            <p class="service-desc">Robust, scalable, and secure server-side solutions that power complex web
+              applications and platforms.</p>
+            <ul class="service-items">
+              <li>API Design &amp; Development</li>
+              <li>Database Architecture</li>
+              <li>Server-Side Logic</li>
+              <li>System Integrations</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       CTA
+  ════════════════════════════════════════════ -->
+    <section class="cta-section" id="cta">
+      <div class="container">
+        <div class="cta-inner fade-in">
+          <div class="cta-text">
+            <h2>Ready to Build Something <span
+                style="background:linear-gradient(135deg,var(--cyan),var(--purple-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Extraordinary?</span>
+            </h2>
+            <p>Have a project in mind? Let's collaborate and turn your vision into stunning digital reality.</p>
+            <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap">
+              <a href="contact.html" class="btn btn-primary" id="cta-contact-btn">
+                <i class="fas fa-rocket"></i> Start a Project
+              </a>
+              <a href="about.html" class="btn btn-outline" id="cta-about-btn">
+                Learn More About Me
+              </a>
+            </div>
+          </div>
+          <div class="cta-portrait">
+            <div class="cta-portrait-inner"><img src="images/profile.jpg" alt="Yamakoshi"
+                onerror="this.outerHTML='🧑‍💻'"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ═══════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════ -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner">
+          <p class="footer-copy">© 2024 — Yamakoshi. All rights reserved.</p>
+          <ul class="footer-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/tatsuya.tanz/" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1GG4w6yPEM/" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/in/tatsuya-yamakoshi-22a39436a" title="LinkedIn"><i
+                class="fab fa-linkedin-in"></i></a>
+
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /site-wrap -->
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

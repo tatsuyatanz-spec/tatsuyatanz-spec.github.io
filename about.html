@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Yamakoshi Portfolio</title>
+  <meta name="description"
+    content="Learn more about Yamakoshi — a dedicated Back-end Developer and creative media specialist with a passion for building robust server-side systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="shortcut icon" href="images/logo.png" type="image/x-icon" />
+</head>
+
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="site-wrap">
+
+    <!-- HEADER -->
+    <header class="site-header scrolled" id="site-header">
+      <div class="container">
+        <nav class="nav-inner">
+          <a href="index.html" class="nav-logo">
+            <div class="logo-icon"><img src="images/logo.png" alt="Logo"
+                onerror="this.style.display='none';this.parentElement.textContent='YK'"></div>
+            <span class="logo-text">YAMAKOSHI</span>
+          </a>
+          <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div class="nav-socials">
+            <a href="https://www.facebook.com/share/1GG4w6yPEM/" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/tatsuya.tanz/" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/tatsuya-yamakoshi-22a39436a" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+
+          </div>
+          <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ═══ PAGE HERO ═══ -->
+    <section class="page-hero">
+      <div class="page-hero-bg"></div>
+      <div class="container">
+        <div class="page-hero-content">
+          <div class="fade-in">
+
+            <h1 class="page-hero-title">ABOUT<br />ME</h1>
+            <p style="color:var(--text-muted);margin-top:1rem;max-width:400px;font-size:0.95rem;">
+              A results-driven Back-end Developer bridging the gap between complex logic 
+              and seamless user experiences.
+            </p>
+          </div>
+          <div class="page-hero-portrait fade-in delay-2">
+            <div class="page-hero-portrait-inner"><img src="images/profile.jpg" alt="Yamakoshi"
+                style="width:100%;height:100%;object-fit:cover;object-position:center top"
+                onerror="this.outerHTML='🧑‍💻'"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ BIO + INFO ═══ -->
+    <section class="about-bio-section">
+      <div class="container">
+        <div class="about-bio-grid">
+
+          <!-- Left: Bio Text + Info Grid -->
+          <div class="fade-in-left">
+
+            <h2 class="section-title" style="font-size:2rem">My Creative <span>Journey</span></h2>
+            <div class="neon-line"></div>
+            <p class="about-bio-text">
+              I'm Yamakoshi, a Back-end Developer and creative media specialist who thrives on 
+              solving complex technical challenges. My background in design gives me a unique 
+              perspective on how server-side performance impacts front-end excellence.
+            </p>
+            <p class="about-bio-text">
+              From humble beginnings crafting event posters for local businesses to managing
+              digital content for multinational brands, every project has sharpened my eye for
+              detail and deepened my passion for creative storytelling. I'm currently available
+              for freelance collaborations and long-term partnerships.
+            </p>
+
+            <div class="about-info-grid" style="margin-top:2rem">
+              <div class="about-info-item">
+                <p class="about-info-label">Birthday</p>
+                <p class="about-info-value">May 20, 2004</p>
+              </div>
+              <div class="about-info-item">
+                <p class="about-info-label">Age</p>
+                <p class="about-info-value">22 Years</p>
+              </div>
+              <div class="about-info-item">
+                <p class="about-info-label">Nationality</p>
+                <p class="about-info-value">Filipino 🇵🇭</p>
+              </div>
+              <div class="about-info-item">
+                <p class="about-info-label">Degree</p>
+                <p class="about-info-value">BSIT</p>
+              </div>
+              <div class="about-info-item">
+                <p class="about-info-label">University</p>
+                <p class="about-info-value">NEMCO</p>
+              </div>
+              <div class="about-info-item">
+                <p class="about-info-label">Status</p>
+                <p class="about-info-value" style="color:var(--cyan)">✦ Available</p>
+              </div>
+              <div class="about-info-item">
+                <p class="about-info-label">Gmail</p>
+                <p class="about-info-value" style="font-size:0.78rem">tatsuya.tanz@gmail.com</p>
+              </div>
+              <div class="about-info-item">
+                <p class="about-info-label">Phone</p>
+                <p class="about-info-value">09460723296</p>
+              </div>
+              <div class="about-info-item">
+                <p class="about-info-label">Location</p>
+                <p class="about-info-value">General Luna, Surigao Del Norte</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Stats -->
+          <div class="about-stats-row fade-in-right">
+
+
+            <div class="stat-card">
+              <div class="stat-number" data-target="7" data-suffix="+">0+</div>
+              <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="200" data-suffix="+">0+</div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="89" data-suffix="">0</div>
+              <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="15" data-suffix="+">0+</div>
+              <div class="stat-label">Design Awards</div>
+            </div>
+
+            <div style="margin-top:1.5rem">
+              <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center"
+                id="about-hire-btn">
+                <i class="fas fa-paper-plane"></i> Hire Me
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ SERVICES (reused) ═══ -->
+    <section class="services-section">
+      <div class="container">
+        <div class="fade-in" style="text-align:center;margin-bottom:3rem">
+
+          <h2 class="section-title">Core <span>Services</span></h2>
+          <div class="neon-line" style="margin:1rem auto"></div>
+        </div>
+
+        <div class="services-grid">
+          <div class="glass-card service-card fade-in delay-1">
+            <div class="service-icon si-1">🎨</div>
+            <h3 class="service-title">Graphic Design</h3>
+            <p class="service-desc">Logos, posters, social media assets, and complete brand identity systems.</p>
+            <ul class="service-items">
+              <li>Logo &amp; Brand Identity</li>
+              <li>Social Media Graphics</li>
+              <li>Poster &amp; Flyer Design</li>
+            </ul>
+          </div>
+          <div class="glass-card service-card fade-in delay-2">
+            <div class="service-icon si-2">🎬</div>
+            <h3 class="service-title">Video Editing</h3>
+            <p class="service-desc">Short-form, long-form, motion graphics, and cinematic cuts for every platform.</p>
+            <ul class="service-items">
+              <li>Short-Form Content</li>
+              <li>Motion Graphics</li>
+              <li>Color Grading</li>
+            </ul>
+          </div>
+          <div class="glass-card service-card fade-in delay-3">
+            <div class="service-icon si-3">🌐</div>
+            <h3 class="service-title">Back-end Development</h3>
+            <p class="service-desc">I build the foundation — secure APIs, efficient databases, and robust server logic.</p>
+            <ul class="service-items">
+              <li>API Architecture</li>
+              <li>Database Management</li>
+              <li>Server Optimization</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ DESIGN BANNER ═══ -->
+    <section class="about-banner">
+      <div class="container">
+        <div class="about-banner-inner fade-in">
+
+          <h2>"Design That Makes<br />A <span
+              style="background:linear-gradient(135deg,var(--cyan),var(--purple-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Difference.</span>"
+          </h2>
+          <p style="margin-top:1rem;max-width:600px;margin-left:auto;margin-right:auto">
+            Every pixel has a purpose. Every frame tells a story. I combine technical mastery
+            with creative intuition to produce work that resonates, converts, and endures.
+          </p>
+          <div style="margin-top:2rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+            <a href="projects.html" class="btn btn-primary" id="about-view-work-btn">
+              <i class="fas fa-eye"></i> See My Work
+            </a>
+            <a href="contact.html" class="btn btn-outline" id="about-contact-btn2">
+              Get in Touch
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ TESTIMONIALS ═══ -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="fade-in" style="text-align:center;margin-bottom:3rem">
+
+          <h2 class="section-title">People Talk <span>About Me</span></h2>
+          <div class="neon-line" style="margin:1rem auto 0"></div>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="glass-card testimonial-card fade-in delay-1">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"Absolutely incredible work. The brand identity package exceeded every
+              expectation — clean, bold, and exactly what our brand needed."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">FN</div>
+              <div>
+                <p class="author-name">Felix Natad</p>
+                <p class="author-role">// CEO, BrandCo</p>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card testimonial-card fade-in delay-2">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"The promo video stopped our scroll rate by 40%. Professional, creative, and
+              delivered ahead of schedule. Highly recommend!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:linear-gradient(135deg,var(--cyan),var(--pink))">JT</div>
+              <div>
+                <p class="author-name">Jeremy Tandan</p>
+                <p class="author-role">// Marketing Lead, TechPulse</p>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card testimonial-card fade-in delay-3">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"Our new website is stunning. Fast, beautiful, and our inquiry rate doubled in
+              the first month. Best investment we've made."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:linear-gradient(135deg,var(--pink),var(--purple))">GN</div>
+              <div>
+                <p class="author-name">Gwen Nagasan</p>
+                <p class="author-role">// Founder, Studio Bloom</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner">
+          <p class="footer-copy">© 2024 — Yamakoshi. All rights reserved.</p>
+          <ul class="footer-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/tatsuya.tanz/" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1GG4w6yPEM/" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/in/tatsuya-yamakoshi-22a39436a" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

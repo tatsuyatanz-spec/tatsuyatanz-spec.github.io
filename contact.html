@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Yamakoshi Portfolio</title>
+  <meta name="description" content="Get in touch with Yamakoshi — available for Back-end Development, server architecture, and system integration projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="shortcut icon" href="images/logo.png" type="image/x-icon" />
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<div class="site-wrap">
+
+  <!-- HEADER -->
+  <header class="site-header scrolled" id="site-header">
+    <div class="container">
+      <nav class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <div class="logo-icon"><img src="images/logo.png" alt="Logo" onerror="this.style.display='none';this.parentElement.textContent='YK'"></div>
+          <span class="logo-text">YAMAKOSHI</span>
+        </a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="nav-socials">
+          <a href="https://www.facebook.com/share/1GG4w6yPEM/" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/tatsuya.tanz/" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/tatsuya-yamakoshi-22a39436a" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+
+        </div>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ═══ PAGE HERO ═══ -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="container">
+      <div class="page-hero-content">
+        <div class="fade-in">
+
+          <h1 class="page-hero-title">CONTACT<br/>ME</h1>
+          <p style="color:var(--text-muted);margin-top:1rem;max-width:420px;font-size:0.95rem;">
+            Ready to start a project? Have a question? I'd love to hear from you.
+            Let's build something amazing together.
+          </p>
+        </div>
+        <div class="page-hero-portrait fade-in delay-2">
+          <div class="page-hero-portrait-inner"><img src="images/profile.jpg" alt="Yamakoshi" style="width:100%;height:100%;object-fit:cover;object-position:center top" onerror="this.outerHTML='🤝'"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT INFO PILLS ═══ -->
+  <section style="padding:3rem 0 0">
+    <div class="container">
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center" class="fade-in pills-container">
+
+        <div style="display:inline-flex;align-items:center;gap:0.75rem;background:rgba(6,182,212,0.1);border:1px solid rgba(6,182,212,0.3);border-radius:50px;padding:0.6rem 1.5rem;">
+          <span style="color:var(--cyan);font-size:1.1rem">📞</span>
+          <span style="font-family:var(--font-mono);font-size:0.85rem;color:var(--text)">09460723296</span>
+        </div>
+
+        <div style="display:inline-flex;align-items:center;gap:0.75rem;background:rgba(124,58,237,0.1);border:1px solid rgba(124,58,237,0.3);border-radius:50px;padding:0.6rem 1.5rem;">
+          <span style="color:var(--purple-light);font-size:1.1rem">📍</span>
+          <span style="font-family:var(--font-mono);font-size:0.85rem;color:var(--text)">General Luna, Surigao Del Norte</span>
+        </div>
+
+        <div style="display:inline-flex;align-items:center;gap:0.75rem;background:rgba(236,72,153,0.1);border:1px solid rgba(236,72,153,0.3);border-radius:50px;padding:0.6rem 1.5rem;">
+          <span style="color:var(--pink);font-size:1.1rem">✦</span>
+          <span style="font-family:var(--font-mono);font-size:0.85rem;color:var(--cyan)">Available for Work</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT MAIN ═══ -->
+  <section class="contact-page-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- LEFT: Info -->
+        <div class="fade-in-left">
+
+          <h2 class="section-title" style="font-size:2rem">Get in <span>Touch</span></h2>
+          <div class="neon-line"></div>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.8;margin-bottom:2rem">
+            Whether you have a project brief ready or just want to explore possibilities,
+            I'm always open to new conversations. Let's turn ideas into impactful digital experiences.
+          </p>
+
+          <div class="contact-info-items">
+            <div class="contact-info-item">
+              <div class="contact-icon icon-cyan">
+                <i class="fas fa-envelope" style="color:var(--cyan)"></i>
+              </div>
+              <div>
+                <p class="contact-label">Email</p>
+                <p class="contact-value">tatsuya.tanz@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon icon-purple">
+                <i class="fas fa-phone" style="color:var(--purple-light)"></i>
+              </div>
+              <div>
+                <p class="contact-label">Phone</p>
+                <p class="contact-value">09460723296</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon icon-pink">
+                <i class="fas fa-map-marker-alt" style="color:var(--pink)"></i>
+              </div>
+              <div>
+                <p class="contact-label">Location</p>
+                <p class="contact-value">General Luna, Surigao Del Norte 🇵🇭</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon icon-green">
+                <i class="fas fa-clock" style="color:#34d399"></i>
+              </div>
+              <div>
+                <p class="contact-label">Response Time</p>
+                <p class="contact-value">Within 24 Hours</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Socials -->
+          <div style="margin-top:2rem">
+
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap">
+              <a href="https://www.facebook.com/share/1GG4w6yPEM/" id="contact-fb" style="display:flex;align-items:center;gap:0.5rem;padding:0.6rem 1rem;background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:10px;color:var(--text-muted);text-decoration:none;font-size:0.8rem;transition:all 0.3s" onmouseover="this.style.borderColor='var(--cyan)';this.style.color='var(--cyan)'" onmouseout="this.style.borderColor='';this.style.color=''">
+                <i class="fab fa-facebook-f"></i> Facebook
+              </a>
+              <a href="https://www.instagram.com/tatsuya.tanz/" id="contact-ig" style="display:flex;align-items:center;gap:0.5rem;padding:0.6rem 1rem;background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:10px;color:var(--text-muted);text-decoration:none;font-size:0.8rem;transition:all 0.3s" onmouseover="this.style.borderColor='var(--pink)';this.style.color='var(--pink)'" onmouseout="this.style.borderColor='';this.style.color=''">
+                <i class="fab fa-instagram"></i> Instagram
+              </a>
+              <a href="https://www.linkedin.com/in/tatsuya-yamakoshi-22a39436a" id="contact-li" style="display:flex;align-items:center;gap:0.5rem;padding:0.6rem 1rem;background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:10px;color:var(--text-muted);text-decoration:none;font-size:0.8rem;transition:all 0.3s" onmouseover="this.style.borderColor='var(--purple-light)';this.style.color='var(--purple-light)'" onmouseout="this.style.borderColor='';this.style.color=''">
+                <i class="fab fa-linkedin-in"></i> LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Form -->
+        <div class="fade-in-right">
+          <div class="glass-card" style="padding:2.5rem">
+
+            <h3 style="font-size:1.3rem;font-weight:700;margin-bottom:1.5rem">
+              Start a <span style="background:linear-gradient(135deg,var(--cyan),var(--purple-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Conversation</span>
+            </h3>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem">
+                <div class="form-group">
+                  <label for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="John Doe" required />
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Email Address</label>
+                  <input type="email" id="contact-email" name="email" placeholder="john@email.com" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" name="subject" placeholder="Project Inquiry / Collaboration..." />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-service">Service Needed</label>
+                <select id="contact-service" name="service" style="background:var(--bg-card);border:1px solid var(--border);border-radius:10px;padding:0.85rem 1rem;color:var(--text);font-family:var(--font-main);font-size:0.9rem;outline:none;appearance:none;cursor:pointer;transition:all 0.3s;width:100%">
+                  <option value="" style="background:#0a0a1a">Select a service...</option>
+                  <option value="graphic" style="background:#0a0a1a">🎨 Graphic Design</option>
+                  <option value="video" style="background:#0a0a1a">🎬 Video Editing</option>
+                  <option value="web" style="background:#0a0a1a">🌐 Back-end Development</option>
+                  <option value="other" style="background:#0a0a1a">💡 Other / General</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Project Details</label>
+                <textarea id="contact-message" name="message" placeholder="Tell me about your project — goals, timeline, budget, anything helps..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="contact-submit" style="width:100%;justify-content:center;padding:1rem">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ RECENT PROJECTS PREVIEW ═══ -->
+  <section style="padding:4rem 0 6rem">
+    <div class="container">
+      <div class="fade-in" style="margin-bottom:2.5rem">
+
+        <h2 class="section-title" style="font-size:2rem">Recent <span>Projects</span></h2>
+        <div class="neon-line"></div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem">
+
+        <div class="glass-card fade-in delay-1" style="padding:1.5rem;cursor:pointer" onclick="window.location='projects.html'">
+          <div style="height:130px;border-radius:10px;background:linear-gradient(135deg,rgba(124,58,237,0.3),rgba(6,182,212,0.2));display:flex;align-items:center;justify-content:center;font-size:2.5rem;margin-bottom:1rem">🎨</div>
+          <span class="project-tag tag-purple" style="margin-bottom:0.5rem;display:inline-block">Graphic Design</span>
+          <h4 style="font-weight:700;margin-bottom:0.5rem">Brand Identity Kit</h4>
+          <p style="font-size:0.8rem;color:var(--text-muted)">LumiBrand — Full brand identity system</p>
+        </div>
+
+        <div class="glass-card fade-in delay-2" style="padding:1.5rem;cursor:pointer" onclick="window.location='projects.html'">
+          <div style="height:130px;border-radius:10px;background:linear-gradient(135deg,rgba(6,182,212,0.3),rgba(124,58,237,0.2));display:flex;align-items:center;justify-content:center;font-size:2.5rem;margin-bottom:1rem">🌐</div>
+          <span class="project-tag tag-cyan" style="margin-bottom:0.5rem;display:inline-block">Back-end Development</span>
+          <h4 style="font-weight:700;margin-bottom:0.5rem">E-Commerce Site</h4>
+          <p style="font-size:0.8rem;color:var(--text-muted)">FashionNest — WordPress + WooCommerce</p>
+        </div>
+
+        <div class="glass-card fade-in delay-3" style="padding:1.5rem;cursor:pointer" onclick="window.location='projects.html'">
+          <div style="height:130px;border-radius:10px;background:linear-gradient(135deg,rgba(236,72,153,0.3),rgba(124,58,237,0.2));display:flex;align-items:center;justify-content:center;font-size:2.5rem;margin-bottom:1rem">🎬</div>
+          <span class="project-tag tag-pink" style="margin-bottom:0.5rem;display:inline-block">Video Editing</span>
+          <h4 style="font-weight:700;margin-bottom:0.5rem">Promo Reel</h4>
+          <p style="font-size:0.8rem;color:var(--text-muted)">TechPulse — 30s brand film</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-copy">© 2024 — Yamakoshi. All rights reserved.</p>
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/tatsuya.tanz/" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/share/1GG4w6yPEM/" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com/in/tatsuya-yamakoshi-22a39436a" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
